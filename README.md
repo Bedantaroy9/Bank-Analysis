@@ -3,7 +3,6 @@
 
 <img width="1307" height="702" alt="Screenshot 2025-07-17 200610" src="https://github.com/user-attachments/assets/5c98f6b5-f72a-43ce-b06c-22af381c5b32" />
 <img width="1356" height="765" alt="Screenshot 2025-07-17 200552" src="https://github.com/user-attachments/assets/301726f0-aea7-4c0e-83f5-322bfa5a330b" />
-<img width="1292" height="697" alt="Screenshot 2025-07-17 200624" src="https://github.com/user-attachments/assets/1c3521ee-2945-48f5-8e7d-b95e7365e613" />
 
 
 # Exploratory Data Analysis (EDA)
